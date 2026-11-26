@@ -1,0 +1,22 @@
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
+*.log
+*.tmp
+*.bak
+*~
+Thumbs.db
+Desktop.ini
+.DS_Store
+Copia de */
+Backup_old/
